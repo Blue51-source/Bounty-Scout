@@ -1,0 +1,58 @@
+test_failure (test_inventory.Inventory.test_failure) ... ok
+test_incomplete (test_inventory.Inventory.test_incomplete) ... ok
+test_invalid_org (test_inventory.Inventory.test_invalid_org) ... ok
+test_nonzero (test_inventory.Inventory.test_nonzero) ... ok
+test_public_cached (test_inventory.Inventory.test_public_cached) ... ok
+test_server_allowlist (test_inventory.Inventory.test_server_allowlist) ... 127.0.0.1 - - [27/Dec/2026 19:19:24] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [27/Dec/2026 19:19:24] "GET /source.zip HTTP/1.1" 200 -
+127.0.0.1 - - [27/Dec/2026 19:19:24] code 404, message Not Found
+127.0.0.1 - - [27/Dec/2026 19:19:24] "GET /?org_slug=bad HTTP/1.1" 404 -
+127.0.0.1 - - [27/Dec/2026 19:19:24] code 404, message Not Found
+127.0.0.1 - - [27/Dec/2026 19:19:24] "GET /scout.py HTTP/1.1" 404 -
+127.0.0.1 - - [27/Dec/2026 19:19:24] code 404, message Not Found
+127.0.0.1 - - [27/Dec/2026 19:19:24] "GET /../private HTTP/1.1" 404 -
+ok
+test_zero (test_inventory.Inventory.test_zero) ... ok
+test_cash_guard_separate_message (test_public.PublicTests.test_cash_guard_separate_message) ... ok
+test_catalog_label (test_public.PublicTests.test_catalog_label) ... ok
+test_crypto_not_cash (test_public.PublicTests.test_crypto_not_cash) ... ok
+test_currency_and_cost (test_public.PublicTests.test_currency_and_cost) ... ok
+test_declined_overrides_funding (test_public.PublicTests.test_declined_overrides_funding) ... ok
+test_public_offline (test_public.PublicTests.test_public_offline) ... ok
+test_public_proposal (test_public.PublicTests.test_public_proposal) ... ok
+test_terminal_punctuation (test_public.PublicTests.test_terminal_punctuation) ... ok
+test_title_redaction (test_public.PublicTests.test_title_redaction) ... ok
+test_url_allowlist (test_public.PublicTests.test_url_allowlist) ... ok
+test_ambiguous_amount (test_scout.Tests.test_ambiguous_amount) ... ok
+test_assigned (test_scout.Tests.test_assigned) ... ok
+test_claimed (test_scout.Tests.test_claimed) ... ok
+test_closed (test_scout.Tests.test_closed) ... ok
+test_demo_cli (test_scout.Tests.test_demo_cli) ... ok
+test_deposit (test_scout.Tests.test_deposit) ... ok
+test_disconnected (test_scout.Tests.test_disconnected) ... ok
+test_endpoint_restricted (test_scout.Tests.test_endpoint_restricted) ... ok
+test_expired (test_scout.Tests.test_expired) ... ok
+test_funding_contradiction (test_scout.Tests.test_funding_contradiction) ... ok
+test_goal (test_scout.Tests.test_goal) ... ok
+test_good_gateway (test_scout.Tests.test_good_gateway) ... ok
+test_html (test_scout.Tests.test_html) ... ok
+test_incomplete (test_scout.Tests.test_incomplete) ... ok
+test_injection (test_scout.Tests.test_injection) ... ok
+test_linked (test_scout.Tests.test_linked) ... ok
+test_malformed_gateway (test_scout.Tests.test_malformed_gateway) ... ok
+test_next_actions (test_scout.Tests.test_next_actions) ... ok
+test_no_fallback (test_scout.Tests.test_no_fallback) ... ok
+test_no_quote (test_scout.Tests.test_no_quote) ... ok
+test_paid (test_scout.Tests.test_paid) ... ok
+test_private_fail_closed (test_scout.Tests.test_private_fail_closed) ... ok
+test_quote_cents (test_scout.Tests.test_quote_cents) ... ok
+test_real_interface_mock (test_scout.Tests.test_real_interface_mock) ... ok
+test_repo_validation (test_scout.Tests.test_repo_validation) ... ok
+test_third_party (test_scout.Tests.test_third_party) ... ok
+test_unfunded (test_scout.Tests.test_unfunded) ... ok
+test_valid (test_scout.Tests.test_valid) ... ok
+
+----------------------------------------------------------------------
+Ran 45 tests in 0.532s
+
+OK
